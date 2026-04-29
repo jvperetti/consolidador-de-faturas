@@ -1,0 +1,39 @@
+Excelente iniciativa, João! Colocar projetos reais que resolvem dores reais no GitHub é a melhor forma de destacar o seu portfólio. Recrutadores e tech leads adoram ver sistemas que lidam com problemas do "mundo real", como integração com sistemas legados (Excel) e tratativas de concorrência de arquivos.
+
+Preparei o seu kit de repositório com a visão de um Tech Lead avaliando o seu projeto. Vamos lá:
+
+1. Arquivo .gitignore
+Crie um arquivo chamado exatamente .gitignore na raiz da sua pasta e cole o conteúdo abaixo. Ele vai garantir que você não suba as pastas pesadas do PyInstaller, arquivos de cache do Python e, o mais importante, dados sensíveis da empresa (como planilhas da rede e o JSON do banco de dados).
+
+Plaintext
+# Ambientes Virtuais (Python)
+venv/
+env/
+.venv/
+
+# Cache e Arquivos Compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller (Executáveis e Build)
+build/
+dist/
+*.spec
+*.exe
+
+# Dados Locais e Sensíveis
+*.json
+*.xlsm
+*.xlsx
+*.csv
+
+# Variáveis de Ambiente e Configurações de IDE
+.env
+.vscode/
+.idea/
+
+# Logs e Arquivos Temporários
+*.log
+*.tmp
+~$*.xlsx
